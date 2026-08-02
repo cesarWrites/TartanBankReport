@@ -1,0 +1,175 @@
+DAILY TRANSACTIONS REPORT 
+ACCOUNT BALANCES
+
+**********
+Account Id A100700.00
+
+TOTAL TRANSACTIONS PROCESSED: 2
+
+FLAGGED OR DECLINED WITHDRAWALS
+----------
+
+Account: A100
+Amount: $500.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A100
+Amount: $120.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A200
+Amount: $1,000.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A200
+Amount: $2,500.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A100
+Amount: $50.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A300
+Amount: $750.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A200
+Amount: $300.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A300
+Amount: $800.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A100
+Amount: $200.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A300
+Amount: $150.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account Id A2001,300.00
+
+TOTAL TRANSACTIONS PROCESSED: 2
+
+FLAGGED OR DECLINED WITHDRAWALS
+----------
+
+Account: A100
+Amount: $500.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A100
+Amount: $120.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A200
+Amount: $1,000.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A200
+Amount: $2,500.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A100
+Amount: $50.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A300
+Amount: $750.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A200
+Amount: $300.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A300
+Amount: $800.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A100
+Amount: $200.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A300
+Amount: $150.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account Id A300750.00
+
+TOTAL TRANSACTIONS PROCESSED: 1
+
+FLAGGED OR DECLINED WITHDRAWALS
+----------
+
+Account: A100
+Amount: $500.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A100
+Amount: $120.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A200
+Amount: $1,000.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A200
+Amount: $2,500.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A100
+Amount: $50.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A300
+Amount: $750.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A200
+Amount: $300.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A300
+Amount: $800.00
+Type:withdraw
+Reason: Insufficent amount
+
+Account: A100
+Amount: $200.00
+Type:deposit
+Reason: Insufficent amount
+
+Account: A300
+Amount: $150.00
+Type:withdraw
+Reason: Insufficent amount
+
