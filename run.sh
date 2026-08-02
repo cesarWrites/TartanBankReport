@@ -6,4 +6,4 @@ set -e
 python3 /Users/smukuti/Development/tartanbank-toolkit/src/process.py ./data/transactions.csv 
 
 
-echo "Transactions processed. Report saved at ${}"
+echo "Transactions processed. Report saved in the reports folder"

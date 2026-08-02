@@ -60,9 +60,3 @@ class Ledger:
             }
         self.flagged.append(failed_withdraw)
 
-# ledger1 = Ledger()
-# ledger1.apply("ACC_001", "deposit", 150.00)
-# print(f"Account ACC_001 Balance: ${ledger1.accounts['ACC_001'].balance}")
-# print(f"Transactions: {ledger1.accounts['ACC_001'].transaction_count}")
-# print(f"Account ACC_001 Balance: ${ledger1.accounts['ACC_001'].balance}")
-# print(f"Flagged Transactions: {ledger1.flagged}")
